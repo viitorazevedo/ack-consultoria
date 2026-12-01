@@ -4,6 +4,12 @@ Eventos e decisões que não ficam óbvios pelo `git log`. Mantido pelo agente `
 
 ---
 
+## 2026-12-01 — Texto do contato com tom consultivo
+
+O texto "Conte em duas linhas o que você precisa..." soava agressivo e podia atrapalhar a
+conversão. Novo texto, a partir da sugestão do usuário: "Conte com a nossa experiência em produtos
+e projetos digitais. Fale com a gente e começamos por um diagnóstico do seu desafio."
+
 ## 2026-11-12 — E-mail no domínio: contato@ackconsultoria.com
 
 Redirecionamento gratuito do WordPress.com para o Gmail, testado pelo usuário. LP, JSON-LD e
