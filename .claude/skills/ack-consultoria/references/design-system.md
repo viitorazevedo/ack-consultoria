@@ -61,6 +61,10 @@ dois temas.
 Coluna de 1080px (`.in`), gutter lateral `max(16px, env(safe-area-inset-*))`. Hero em duas
 colunas que viram uma abaixo de 820px. Sem animações.
 
+Grades com número fixo de colunas por faixa de largura, nunca `auto-fit`, para não sobrar um
+item sozinho na última linha: cartões de serviço em 4 colunas, 2 abaixo de 980px e 1 abaixo de
+520px; etapas em 3 colunas e 1 abaixo de 720px. Títulos de seção com `line-height:1.2`.
+
 ## SEO e `<head>` (obrigatório em toda página)
 
 `<html lang="pt-BR">`, `<title>`, meta description, `meta robots`, `link rel="canonical"`, Open
