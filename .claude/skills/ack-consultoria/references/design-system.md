@@ -64,6 +64,8 @@ colunas que viram uma abaixo de 820px. Sem animações.
 Grades com número fixo de colunas por faixa de largura, nunca `auto-fit`, para não sobrar um
 item sozinho na última linha: cartões de serviço em 4 colunas, 2 abaixo de 980px e 1 abaixo de
 520px; etapas em 3 colunas e 1 abaixo de 720px. Títulos de seção com `line-height:1.2`.
+Links da nav abaixo de 820px têm área de toque de 44px+, com padding compensado por margem
+negativa para não mudar o espaçamento visual.
 
 ## SEO e `<head>` (obrigatório em toda página)
 

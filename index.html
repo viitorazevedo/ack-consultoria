@@ -129,6 +129,8 @@
       .hero .in{padding-block:36px 44px;}
       section.pad .in{padding-block:44px;}
     }
+    /* Alvo de toque da nav com 44px+, sem mudar o espaçamento visual (padding compensado por margem negativa). */
+    @media (max-width:820px){ nav a{display:block;padding:14px 0;margin-block:-14px;} }
     @media (max-width:720px){ .steps{grid-template-columns:1fr;} }
     @media (max-width:520px){ .cards{grid-template-columns:1fr;} }
   </style>
