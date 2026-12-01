@@ -45,6 +45,11 @@ texto final antes de acionar o `publisher`. Ajustes pequenos de texto que o usu�
 
 ## 3. Validar antes de publicar (artefato do Claude)
 
+Para design, alinhamento e responsividade, acione o agente **`front`**
+(`.claude/agents/front.md`): ele mede a página em várias larguras e nos dois temas, corrige o
+CSS localmente e devolve uma tabela de problemas. Use depois de qualquer mudança visual. Ele
+não faz commit nem push.
+
 Antes de qualquer push com mudança visual ou de mensagem, publique uma prévia como artefato do
 Claude (Artifact tool, tipo "Design" para comparar variações lado a lado, ou página simples para
 revisar a página inteira) e mande o link ao usuário. Só dê push depois da aprovação dele.
