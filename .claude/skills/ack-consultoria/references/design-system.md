@@ -52,7 +52,9 @@ dois temas.
   por `--line`.
 - **Cartão** (`.card`): `--surface`, borda `--line`, raio 4px, tags (`.tags span`) com borda fina.
 - **Etapas** (`.steps`): lista ordenada na faixa escura, linha superior em `--mint`, rótulo "Etapa N" gerado por CSS counter.
-- **Caixa de contato** (`.box`): `dl` com rótulos em caixa alta, botões de contato abaixo.
+- **Contato** (`#contato`): coluna única com título, subtítulo, botões (`.cta-row`) e, abaixo,
+  a linha de atendimento (`.contact-note`, rótulo em caixa alta). O antigo card lateral (`.box`)
+  saiu em 2026-12-01: com só um item, ficava desequilibrado ao lado do texto.
 
 ## Layout
 
